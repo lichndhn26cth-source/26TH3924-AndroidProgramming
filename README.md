@@ -3,7 +3,9 @@ Kho lưu trữ mã nguồn các bài thực hành môn Lập trình thiết bị
 
 ### Danh sách bài thực hành
 | STT | Thư mục | Nội dung | Trạng thái |
-
+| :--- | :--- | :--- | :--- |
+| 1 | BT1 | Bài thực hành buổi 1 | Hoàn thành |
+| 2 | BT B2 | Bài thực hành buổi 2 | Hoàn thành |
 | 3 | danhsachtinhthanh | Bài 8: Hiển thị danh sách tỉnh thành bằng RecyclerView và CardView | Hoàn thành |
 
 ### Kết quả chạy ứng dụng
